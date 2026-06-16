@@ -1,0 +1,140 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #2d3748;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* Header */
+.ds-header {
+    background: #1a365d;
+    color: #fff;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.ds-header__logo { display: flex; align-items: center; gap: 0.6rem; font-size: 1.25rem; }
+.ds-header__logo-icon { font-size: 1.6rem; }
+.ds-header__nav { display: flex; gap: 1.5rem; }
+.ds-header__nav a { color: #bee3f8; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+.ds-header__nav a:hover { color: #fff; }
+
+/* Main */
+.ds-main { flex: 1; padding: 2.5rem 2rem; max-width: 1100px; width: 100%; margin: 0 auto; }
+
+/* Hero */
+.ds-hero {
+    background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 3.5rem 3rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+.ds-hero h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 1rem; }
+.ds-hero p  { font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; line-height: 1.7; }
+.ds-hero__buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+/* Feature Cards */
+.ds-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.ds-feature-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    transition: transform 0.2s;
+}
+.ds-feature-card:hover { transform: translateY(-4px); }
+.ds-feature-card__icon { font-size: 2.5rem; display: block; margin-bottom: 0.75rem; }
+.ds-feature-card h3 { font-size: 1.1rem; color: #1a365d; margin-bottom: 0.5rem; }
+.ds-feature-card p  { font-size: 0.9rem; color: #718096; }
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.65rem 1.4rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s, transform 0.1s;
+}
+.btn:hover   { opacity: 0.9; transform: translateY(-1px); }
+.btn:active  { transform: translateY(0); }
+.btn--primary   { background: #2b6cb0; color: #fff; }
+.btn--secondary { background: #fff; color: #2b6cb0; border: 2px solid #2b6cb0; }
+.btn--ghost     { background: transparent; color: #4a5568; border: 2px solid #cbd5e0; }
+
+/* Booking Form */
+.ds-form-container {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2.5rem 3rem;
+    max-width: 560px;
+    margin: 0 auto;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.ds-form-container h2 { font-size: 1.6rem; color: #1a365d; margin-bottom: 0.4rem; }
+.ds-form-container p  { color: #718096; margin-bottom: 1.8rem; }
+.ds-form { display: flex; flex-direction: column; gap: 1.2rem; }
+.ds-form__group { display: flex; flex-direction: column; gap: 0.4rem; }
+.ds-form__group label { font-weight: 600; font-size: 0.9rem; color: #2d3748; }
+.ds-form__group input,
+.ds-form__group select {
+    padding: 0.6rem 0.9rem;
+    border: 1.5px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    background: #f7fafc;
+}
+.ds-form__group input:focus,
+.ds-form__group select:focus { outline: none; border-color: #2b6cb0; background: #fff; }
+.ds-form__actions { display: flex; gap: 0.8rem; margin-top: 0.5rem; flex-wrap: wrap; }
+
+/* Schedule Table */
+.ds-schedule-container {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+.ds-schedule-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.8rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.ds-schedule-header h2 { font-size: 1.5rem; color: #1a365d; }
+.ds-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.ds-table th { background: #1a365d; color: #fff; padding: 0.75rem 1rem; text-align: left; font-weight: 600; }
+.ds-table td { padding: 0.7rem 1rem; border-bottom: 1px solid #e2e8f0; }
+.ds-table tbody tr:hover { background: #ebf8ff; }
+.ds-table tbody tr:last-child td { border-bottom: none; }
+.ds-table-info { margin-top: 1rem; font-size: 0.85rem; color: #718096; text-align: right; }
+
+/* Status Badge */
+.ds-badge { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.ds-badge--blue  { background: #ebf8ff; color: #2b6cb0; }
+.ds-badge--green { background: #f0fff4; color: #276749; }
+
+/* Empty State */
+.ds-empty { text-align: center; padding: 3rem; color: #718096; }
+.ds-empty a { color: #2b6cb0; font-weight: 600; }
+
+/* Footer */
+.ds-footer { background: #1a365d; color: #bee3f8; text-align: center; padding: 1.2rem 2rem; font-size: 0.85rem; margin-top: auto; }
+.ds-footer p + p { margin-top: 0.25rem; opacity: 0.75; }
